@@ -1,4 +1,4 @@
-﻿TARGET_NAME := cubspielecom
+TARGET_NAME := cubspielecom
 STATIC_LINKING ?= 0
 
 GIT_VERSION := $(shell git rev-parse --short HEAD 2>/dev/null)
