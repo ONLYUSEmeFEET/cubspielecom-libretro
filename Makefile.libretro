@@ -1,4 +1,4 @@
-TARGET_NAME := cubspielecom
+﻿TARGET_NAME := cubspielecom
 STATIC_LINKING ?= 0
 
 GIT_VERSION := $(shell git rev-parse --short HEAD 2>/dev/null)
@@ -91,7 +91,7 @@ else ifeq ($(platform), ctr)
 endif
 
 ifeq ($(STATIC_LINKING), 1)
-  ifeq ($(TARGET),)
+  ifneq ($(platform), emscripten)
     TARGET := $(TARGET_NAME)_libretro_$(platform).a
   endif
   CFLAGS += -DSTATIC_LINKING
