@@ -1,4 +1,4 @@
-# Cub Spiele.Com — Libretro Core (`cubspielecom-libretro`)
+# Cub Spiele.Com – Libretro Core (`cubspielecom-libretro`)
 
 A pure C99 **libretro** core for the 1997 **Tiger Game.com** (Sharp SM8521) handheld console, ported from **[Cub Spiele.Com](https://github.com/ONLYUSEmeFEET/Cub-Spiele.Com)** with zero external dependencies.
 
@@ -15,7 +15,7 @@ A pure C99 **libretro** core for the 1997 **Tiger Game.com** (Sharp SM8521) hand
 - **Full Libretro Integration** (`src/libretro.c`)
   - Core Options V2 (with legacy fallback), Memory Maps (`RETRO_ENVIRONMENT_SET_MEMORY_MAPS`), `RETRO_MEMORY_SAVE_RAM` (8KB NVRAM `.srm`), portable little-endian savestates, and no-game BIOS boot
   - **Dual-Cartridge Subsystem** (`gamecom_dual_cart`) for loading Cartridge Slot 1 + Slot 2 simultaneously
-  - **Direct `gamecom.zip` BIOS Support** (`src/zip_bios.c`) — loads standard RetroArch/MAME/No-Intro BIOS archives automatically
+  - **Direct `gamecom.zip` BIOS Support** (`src/zip_bios.c`) – loads standard RetroArch/MAME/No-Intro BIOS archives automatically
 
 ## BIOS Setup
 Place **either** of the following in RetroArch's `system/` or `system/gamecom/` directory:
@@ -54,4 +54,4 @@ gcc -std=c99 -O2 -Iinclude -Isrc tests/unit_tests.c src/sm8521.c src/lcd.c src/a
 ```
 
 ## License
-**BSD-3-Clause** — see [LICENSE](LICENSE). Includes attribution to the MAME SM8500 / Game.com driver authors (Wilbert Pol, Robbbert, MAMEdev).
+**BSD-3-Clause** – see [LICENSE](LICENSE). Includes attribution to the MAME SM8500 / Game.com driver authors (Wilbert Pol, Robbbert, MAMEdev).
