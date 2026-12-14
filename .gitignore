@@ -10,7 +10,15 @@ build/
 *.state
 *.ppm
 *.png
+!docs/screenshots/*.png
 desktop.ini
 **/desktop.ini
 roms/
 system/
+
+# Local AI workspace tooling & deliberation logs
+.agents/
+AGENTS.md
+GEMINI.md
+PROJECT_CONTEXT.md
+specs/
