@@ -2,6 +2,8 @@
 
 A pure C99 libretro core for the 1997 Tiger Game.Com handheld console, ported from [Cub Spiele.Com](https://github.com/ONLYUSEmeFEET/Cub-Spiele.Com) with zero external dependencies. Load it in RetroArch to play single or dual Game.Com cartridges with calibrated LCD palettes, 28mm speaker audio, and touchscreen or right-stick stylus controls.
 
+*AI Disclosure: Developed with AI assistance from Gemini 4 (Gemini 4 Neon) in Google Antigravity.*
+
 <p align="center">
   <img src="docs/screenshots/hero_olive_gameplay.png" alt="Cub Spiele.Com Libretro Core Olive Green Gameplay">
 </p>
@@ -70,4 +72,4 @@ For C99 module architecture, SM8521 memory maps, audio DSP filter specifications
 
 ---
 
-Created by [ONLYUSEmeFEET](https://github.com/ONLYUSEmeFEET). Licensed under BSD-3-Clause ([LICENSE](LICENSE)), with attribution to the MAME SM8500 and Game.Com driver authors (Wilbert Pol, Robbbert, MAMEdev).
+Created by [ONLYUSEmeFEET](https://github.com/ONLYUSEmeFEET) with AI assistance from Gemini 4 (Gemini 4 Neon) in Google Antigravity. Licensed under BSD-3-Clause ([LICENSE](LICENSE)), with attribution to the MAME SM8500 and Game.Com driver authors (Wilbert Pol, Robbbert, MAMEdev).
